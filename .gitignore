@@ -1,0 +1,33 @@
+# Build outputs & IDE files
+.DS_Store
+._*
+*.swp
+*.swo
+*~
+
+# iOS / Xcode / SwiftPM
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserdata
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+Pods/
+
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Secrets & local env
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
